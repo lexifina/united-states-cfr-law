@@ -1,0 +1,21 @@
+{
+ "corpus": "us/federal/cfr",
+ "path": "united-states/federal/cfr",
+ "acts": 9176,
+ "future_branch": "future",
+ "publisher": "Office of the Federal Register",
+ "name": "United States (Code of Federal Regulations)",
+ "code": "US",
+ "language": "en",
+ "coverage": "9176 acts, 35500 dated versions from 2015-12-18 to 2026-10-26",
+ "history": "in-force",
+ "history_from": "2015-12-18",
+ "record_to": "2026-10-28",
+ "checked_on": "2026-10-28",
+ "record_note": "Publisher: Office of the Federal Register.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
