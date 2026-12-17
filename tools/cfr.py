@@ -1,6 +1,6 @@
 """Prints the Code of Federal Regulations as it stood on a given day, read from this repository's history.
 
-    python tools/cfr.py 2024-06-01 "12 CFR 1026.43"     # one section (file title-12-part-1026/sec-0043.md)
+    python tools/cfr.py 2024-06-01 "12 CFR 1026.43"     # one section (file title-12/part-1026/sec-0043.md)
     python tools/cfr.py 2024-06-01 "12 CFR 1026"        # a whole part
     python tools/cfr.py --law 2024-06-01 "17 CFR 240.10b-5"   # also name who is credited for the version shown
 

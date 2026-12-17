@@ -14,6 +14,8 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 
 ## What is in it
 
+Each part below (`title-40-part-0001`) is the act id; since 2026-12-17 its folder is `title-40/part-0001/` (`data/paths.json`; see `STRUCTURE.md`).
+
 | Act | Title | Versions | Span |
 | --- | --- | ---: | --- |
 | `title-40-part-0001` | Title 40 of the Code of Federal Regulations (Protection of Environment), Part 1 | 3 | 2017-05-30 to 2024-10-31 |

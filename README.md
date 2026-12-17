@@ -4,7 +4,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 The Code of Federal Regulations (CFR), one file per section or appendix, as a git history from the 2017 annual editions to today's eCFR. Each change is a commit dated the day it took effect and, where the section's source note names it, authored by the Federal Register document that made it. It follows the shared design of [lexifina/global-law](https://github.com/lexifina/global-law), which places it at `united-states/cfr/acts`.
 
-Titles are added one at a time; the titles held so far are those with a `title-NN-part-*` folder.
+Titles are added one at a time; the titles held so far are those with a `title-NN/` folder.
 
 ## A lawyer's questions as git commands
 
@@ -12,11 +12,11 @@ Titles are added one at a time; the titles held so far are those with a `title-N
 | --- | --- |
 | What did 12 CFR 1026.43 say on 1 June 2022? | `python tools/cfr.py 2022-06-01 "12 CFR 1026.43"` |
 | A whole part on a day | `python tools/cfr.py 2022-06-01 "12 CFR 1026"` |
-| Every change to a section | `git log -p -- title-12-part-1026/sec-0043.md` |
-| Which rule wrote each line | `git blame title-12-part-1026/sec-0043.md` |
+| Every change to a section | `git log -p --follow -- title-12/part-1026/sec-0043.md` |
+| Which rule wrote each line | `git blame title-12/part-1026/sec-0043.md` |
 | Everything one Federal Register document changed | `git log --author="89 FR 64577"` |
 
-Files: each CFR part is a folder, `title-12-part-1026/`; a section is `sec-<number after the dot>.md` with every run of digits padded to four (12 CFR 1026.43 is `sec-0043.md`, 17 CFR 240.10b-5 is `title-17-part-0240/sec-0010b-0005.md`); an appendix or supplement is `appendix-a.md`, `supplement-i.md`. `tools/cfr.py` finds the file for you. Each file starts with the section's heading as printed, then one paragraph or table row per line (cells joined by ` | `).
+Files: each CFR title is a folder and each of its parts a folder in it, `title-12/part-1026/` (until 2026-12-17 each part was a folder at the top, `title-12-part-1026/`; see `STRUCTURE.md`); a section is `sec-<number after the dot>.md` with every run of digits padded to four (12 CFR 1026.43 is `sec-0043.md`, 17 CFR 240.10b-5 is `title-17/part-0240/sec-0010b-0005.md`); an appendix or supplement is `appendix-a.md`, `supplement-i.md`. `tools/cfr.py` finds the file for you. Each file starts with the section's heading as printed, then one paragraph or table row per line (cells joined by ` | `).
 
 ## Dates and authors
 
