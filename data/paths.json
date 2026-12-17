@@ -2,6 +2,12 @@
 "layout": "title-<NN>/part-<NNNN>/ (the CFR's own title and part)",
 "since": "2026-12-17",
 "note": "Act folders before the layout move were at the top of the repository, named by the act id (title-<NN>-part-<NNNN>); paths maps each id to its folder.",
+"place": [
+[
+"title-(\\d+)-(part-.+)",
+"title-\\1/\\2"
+]
+],
 "paths": {
 "title-01-part-0001": "title-01/part-0001",
 "title-01-part-0002": "title-01/part-0002",
